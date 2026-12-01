@@ -6,30 +6,23 @@
 El desarrollo tecnológico de RECONEXA comprende el diseño electrónico, la fabricación de la estructura física y la integración de los componentes destinados a la caracterización de residuos metálicos.
 
 ## 2. Diseño de la tarjeta electrónica PCB
-
-![Diseño PCB](imagenes/pcb.jpg)
-
-**Figura 1. Diseño de la tarjeta electrónica de RECONEXA.**
-
 Se desarrolló el diseño de la tarjeta electrónica mediante EasyEDA, considerando la ubicación del microcontrolador XIAO ESP32-S3 y los conectores de los sensores.
 
 En la imagen se observan las pistas eléctricas, los pines de conexión, los puntos de alimentación y los orificios de fijación. Este diseño permite organizar las conexiones de los componentes electrónicos del prototipo.
+![Diseño PCB](imagenes/pcb.jpg)<img width="1434" height="1094" alt="WhatsApp Image 2026-12-01 at 6 09 35 PM" src="https://github.com/user-attachments/assets/0953c007-4202-4d9c-b0be-7c0ffd975a8e" />
+
+
+**Figura 1. Diseño de la tarjeta electrónica de RECONEXA.**
 
 ## 3. Diseño tridimensional de la estructura
-
-![Diseño 3D](imagenes/diseno_3d.jpg)
-
-**Figura 2. Vista explosionada de RECONEXA.**
-
 Se desarrolló el modelo tridimensional de la estructura mediante Onshape.
 
 En la imagen se identifican la base, el cuerpo principal, el soporte superior y las tapas. La separación de estas piezas permite comprender su distribución y facilita el proceso de fabricación y armado del prototipo.
+![Diseño 3D](imagenes/diseno_3d.jpg)<img width="645" height="351" alt="image" src="https://github.com/user-attachments/assets/851b922d-1733-4145-a16c-930254b155b6" />
+
+**Figura 2. Vista explosionada de RECONEXA.**
 
 ## 4. Preparación de los componentes electrónicos
-
-![Componentes electrónicos](imagenes/componentes.jpg)
-
-**Figura 3. Preparación de los circuitos electrónicos y pantalla TFT.**
 
 Se realizó el armado de circuitos electrónicos sobre placas perforadas para organizar las conexiones del prototipo.
 
@@ -38,16 +31,15 @@ En la imagen se observan resistencias, conectores, cables, un módulo electróni
 Esta etapa permite avanzar desde las conexiones experimentales hacia una distribución física más organizada de los componentes.
 
 ## 5. Armado e integración física del prototipo
-
-![Integración física](imagenes/integracion.jpg)
-
-**Figura 4. Instalación de los componentes electrónicos dentro de la estructura de RECONEXA.**
-
 Se realizó la instalación de placas electrónicas y cables dentro de la estructura física del prototipo.
 
 En la imagen se observa la distribución interna de los componentes en diferentes compartimentos. Esta organización permite aprovechar el espacio disponible y facilita la conexión, protección y acceso a los circuitos electrónicos.
 
 El armado físico representa un avance hacia la integración de los componentes de RECONEXA en una sola estructura.
+![Integración física](imagenes/integracion.jpg)<img width="2484" height="3146" alt="image" src="https://github.com/user-attachments/assets/ee96fc3c-10c5-4424-bf2a-ef64c87b71bc" />
+
+
+**Figura 4. Instalación de los componentes electrónicos dentro de la estructura de RECONEXA.**
 
 ## 6. Entorno simulado cercano al real
 
